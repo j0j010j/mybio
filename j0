@@ -1,0 +1,19 @@
+seq = "ATGCGTAA"
+
+print("DNA sequence:", seq)
+print("length:", len(seq))
+
+# Frame 1
+print("\nFrame 1:")
+for i in range(0, len(seq), 3):
+    print(seq[i:i+3])
+
+# Frame 2
+print("\nFrame 2:")
+for i in range(1, len(seq), 3):
+    print(seq[i:i+3])
+
+# Frame 3
+print("\nFrame 3:")
+for i in range(2, len(seq), 3):
+    print(seq[i:i+3])
